@@ -110,6 +110,6 @@ tests/cinemaid.test.js pengujian unit dan integrasi
 ## Batasan
 
 - Ini adalah klien tidak resmi; API dapat berubah sewaktu-waktu.
-- Kunci penandatanganan media menggunakan nilai hasil pengamatan dan dapat diganti lewat `CINEMAID_MEDIA_KEY` bila berubah.
+- Kunci penandatanganan media menggunakan nilai hasil pengamatan dan dapat berubah sewaktu-waktu.
 - HLS terenkripsi dan `EXT-X-BYTERANGE` belum didukung.
 - Gunakan hanya untuk konten yang secara sah dapat Anda akses.
