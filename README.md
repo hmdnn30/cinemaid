@@ -92,16 +92,6 @@ Catatan:
 - Port `serve` default `8787`; jika sedang terpakai, server mencoba port berikutnya dan mencetak URL aktual.
 - Semua perintah katalog dan detail mendukung `--json`.
 
-## Konfigurasi
-
-Variabel lingkungan opsional:
-
-| Variabel | Fungsi |
-| --- | --- |
-| `CINEMAID_BASE` | Mengganti base URL API bawaan. |
-| `CINEMAID_DEVICE_ID` | Mengganti device ID yang dikirim di header. |
-| `CINEMAID_MEDIA_KEY` | Mengganti kunci penandatanganan URL media. |
-
 ## Pengujian
 
 ```bash
