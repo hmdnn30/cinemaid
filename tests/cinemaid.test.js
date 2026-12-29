@@ -262,7 +262,7 @@ test('startPlayerServer advances past an occupied port', async (t) => {
   assert.match(await page.text(), /Port/);
 });
 
-test('TUI layout measures ANSI, wide characters, and wraps with an ellipsis', () => {
+test('Layout measures ANSI, wide characters, and wraps with an ellipsis', () => {
   const layout = cinemaid.tuiLayout;
   assert.equal(layout.displayWidth('\x1b[31mAB\x1b[0m'), 2);
   assert.equal(layout.displayWidth('电影'), 4);
