@@ -2,8 +2,6 @@
 
 Alat Node.js tidak resmi untuk menjelajahi katalog, melihat detail, memutar stream lewat browser lokal, dan mengunduh video (MP4/HLS) dari layanan CinemaID. Ditulis dalam satu file tanpa dependency runtime.
 
-> Untuk penggunaan pribadi dan edukasi. Hormati hak cipta, syarat layanan, dan peraturan yang berlaku.
-
 ## Fitur
 
 - Antarmuka terminal penuh warna dengan navigasi keyboard dan tampilan responsif.
@@ -107,9 +105,6 @@ scraper/cinemaid.js    aplikasi, penghubung API, downloader, dan pemutar lokal
 tests/cinemaid.test.js pengujian unit dan integrasi
 ```
 
-## Batasan
+## Lisensi
 
-- Ini adalah klien tidak resmi; API dapat berubah sewaktu-waktu.
-- Kunci penandatanganan media menggunakan nilai hasil pengamatan dan dapat berubah sewaktu-waktu.
-- HLS terenkripsi dan `EXT-X-BYTERANGE` belum didukung.
-- Gunakan hanya untuk konten yang secara sah dapat Anda akses.
+MIT. Lihat [LICENSE](LICENSE).
